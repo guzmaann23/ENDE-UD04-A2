@@ -37,7 +37,7 @@ public class PruebaFigura {
         double altura = pedirValor(PEDIR_ALTURA);
 
         double area = (base * altura) / 2;
-        System.out.println("Área del triángulo: " + area);
+        System.out.println("EL Área del triángulo: " + area);
     }
 
     private void procesarRectangulo() {
@@ -45,14 +45,14 @@ public class PruebaFigura {
         double altura = pedirValor(PEDIR_ALTURA);
 
         double area = base * altura;
-        System.out.println("Área del rectángulo: " + area);
+        System.out.println("El Área del rectángulo: " + area);
     }
 
     private void procesarCuadrado() {
         double lado = pedirValor(PEDIR_LADO);
 
         double area = lado * lado;
-        System.out.println("Área del cuadrado: " + area);
+        System.out.println("El Área del cuadrado: " + area);
     }
 
     private double pedirValor(String mensaje) {
