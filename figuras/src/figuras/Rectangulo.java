@@ -1,0 +1,84 @@
+package figuras;
+
+import java.awt.Color;
+
+/**
+ * Representa un rectángulo definido por su base y altura,
+ * además de su centro y color heredados de {@link Figura}.
+ * 
+ * @author guzmanss
+ * @version 1.0
+ */
+public class Rectangulo extends Figura {
+    private double base;
+    private double altura;
+
+    /**
+     * Crea un rectángulo a partir de su centro, color, base y altura.
+     * 
+     * @param x      coordenada x del centro
+     * @param y      coordenada y del centro
+     * @param color  color del rectángulo
+     * @param base   longitud de la base
+     * @param altura longitud de la altura
+     */
+    public Rectangulo(double x, double y, Color color, double base, double altura) {
+        super(x, y, color);
+        this.base = base;
+        this.altura = altura;
+    }
+
+    /**
+     * Devuelve la base del rectángulo.
+     * 
+     * @return base del rectángulo
+     */
+    public double getBase() {
+        return base;
+    }
+
+    /**
+     * Devuelve la altura del rectángulo.
+     * 
+     * @return altura del rectángulo
+     */
+    public double getAltura() {
+        return altura;
+    }
+
+    /**
+     * Modifica la base del rectángulo.
+     * 
+     * @param base nueva base
+     */
+    public void setBase(double base) {
+        this.base = base;
+    }
+
+    /**
+     * Modifica la altura del rectángulo.
+     * 
+     * @param altura nueva altura
+     */
+    public void setAltura(double altura) {
+        this.altura = altura;
+    }
+
+    /**
+     * Calcula el perímetro del rectángulo.
+     * 
+     * @return perímetro del rectángulo
+     */
+    public double perimetro() {
+        return 2 * base + 2 * altura;
+    }
+
+    /**
+     * Calcula el área del rectángulo.
+     * 
+     * @return área del rectángulo
+     */
+    public double area() {
+        return base * altura;
+    }
+}
